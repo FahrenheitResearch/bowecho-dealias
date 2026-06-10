@@ -1,0 +1,16 @@
+[package]
+name = "bowecho-dealias"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/FahrenheitResearch/bowecho-dealias"
+description = "Region-based Doppler velocity dealiasing (unfolding) for weather radar, extracted from the BowEcho NEXRAD viewer"
+keywords = ["radar", "dealias", "doppler", "nexrad", "meteorology"]
+categories = ["science", "algorithms"]
+readme = "README.md"
+
+[lib]
+name = "bowecho_dealias"
+
+[dependencies]
